@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "forgets sausages that are grilling",
+    "edits": [{ "file": "src/core.ts", "find": "    case 'grilling':\n      return ticket.order.qty\n", "replace": "" }] },
+  { "id": 2, "name": "doesn't parse hotdog quantity",
+    "edits": [{ "file": "src/shell.ts", "find": "  qty: Qty,\n", "replace": "  qty: z.number(),\n" }] },
+  { "id": 3, "name": "serves raw sausages",
+    "edits": [{ "file": "src/core.ts", "find": "if (ticket?.status !== 'grilling') return reject('not grilled')", "replace": "if (ticket?.status !== 'placed') return reject('not grilled')" }] },
+  { "id": 4, "name": "reads the wall clock",
+    "edits": [{ "file": "src/core.ts", "find": "const { order, hour } = command", "replace": "const { order } = command, hour = new Date().getHours()" }] },
+  { "id": 5, "name": "checks the wrong stock",
+    "edits": [{ "file": "src/core.ts", "find": "state.stock[order.sausage] >= order.qty", "replace": "state.stock.beef >= order.qty" }] },
+  { "id": 6, "name": "stays open past 23:00",
+    "edits": [{ "file": "src/core.ts", "find": "hour < CLOSES", "replace": "hour <= CLOSES" }] },
+  { "id": 7, "name": "squeezes one more on the grill",
+    "edits": [{ "file": "src/core.ts", "find": "<= GRILL_SPACE", "replace": "<= GRILL_SPACE + 1" }] },
+  { "id": 8, "name": "never runs out of stock",
+    "edits": [{ "file": "src/core.ts", "find": "state.stock[order.sausage] - order.qty", "replace": "state.stock[order.sausage]" }] },
+  { "id": 9, "name": "accepts an order for zero",
+    "edits": [{ "file": "src/shell.ts", "find": ".gte(1)", "replace": ".gte(0)" }] },
+  { "id": 10, "name": "grills veggie next to beef",
+    "edits": [{ "file": "src/core.ts", "find": "      if (!matchesGrill(state, ticket)) return reject('cross-contamination')\n", "replace": "" }] }
+]

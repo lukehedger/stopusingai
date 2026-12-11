@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(bun run mutants)",
+      "Bash(bun mutate.ts:*)",
+      "Bash(bun ../mutate.ts:*)",
+      "Bash(bun verify)",
+      "Bash(bun test:*)"
+    ],
+    "deny": [
+      "Read(./deck/**)",
+      "Read(./mod/**)",
+      "Read(./tools/**)",
+      "Read(./README.md)",
+      "Read(./demos/README.md)",
+      "Read(./demos/steps/**)",
+      "Bash(bun step.ts:*)",
+      "Bash(bun ../step.ts:*)",
+      "Bash(bun run step:*)",
+      "Edit(./demos/mutants.json)",
+      "Edit(./demos/mutants-0.json)",
+      "Edit(./demos/mutate.ts)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  }
+}

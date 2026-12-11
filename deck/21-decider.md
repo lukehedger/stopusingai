@@ -1,0 +1,4 @@
+---
+view: decider
+---
+# Decider

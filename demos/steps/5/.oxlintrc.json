@@ -1,0 +1,19 @@
+{
+  "overrides": [
+    {
+      "files": ["src/core.ts"],
+      "rules": {
+        "no-restricted-imports": ["error", {
+          "paths": [{
+            "name": "./shell",
+            "message": "The core never imports the shell."
+          }]
+        }],
+        "no-restricted-globals": ["error", {
+          "name": "Date",
+          "message": "The core is told the time by the shell."
+        }]
+      }
+    }
+  ]
+}

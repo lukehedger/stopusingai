@@ -1,0 +1,6 @@
+{
+  "name": "talk",
+  "version": "0.1.0",
+  "description": "Give a talk from inside Claude Code: full-screen slides from deck/*.md, one-key live demos",
+  "types": "./types/index.d.ts"
+}

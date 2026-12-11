@@ -1,0 +1,4 @@
+---
+view: picture
+picture: pocock
+---

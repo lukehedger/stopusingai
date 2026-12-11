@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "verify": "tsc -p . && oxlint -c .oxlintrc.json --deny-warnings src/*.ts && bun test && bun ../mutate.ts --strict"
+  }
+}

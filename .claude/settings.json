@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "talk@stopusingai": true
+  },
+  "extraKnownMarketplaces": {
+    "stopusingai": {
+      "source": {
+        "source": "directory",
+        "path": "."
+      }
+    }
+  }
+}

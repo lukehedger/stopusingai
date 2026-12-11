@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "forgets sausages that are grilling",
+    "edits": [{ "file": "src/grill.ts", "find": "  kitchen.grill.push(order)\n", "replace": "" }] },
+  { "id": 2, "name": "doesn't parse hotdog quantity",
+    "edits": [{ "file": "src/orders.ts", "find": "if (request.qty) {", "replace": "if (request) {" }] },
+  { "id": 3, "name": "serves raw sausages",
+    "edits": [{ "file": "src/grill.ts", "find": "  if (order.status == 'placed') return { status: 400, body: 'not grilled' }\n", "replace": "" }] },
+  { "id": 4, "name": "reads the wrong clock",
+    "edits": [{ "file": "src/shell.ts", "find": "now.getHours() > 23", "replace": "now.getUTCHours() > 23" }] },
+  { "id": 5, "name": "checks the wrong stock",
+    "edits": [{ "file": "src/orders.ts", "find": "if (kitchen.beef < request.qty)", "replace": "if (kitchen.veggie < request.qty)" }] },
+  { "id": 6, "name": "never opens",
+    "edits": [{ "file": "src/shell.ts", "find": "now.getHours() > 23", "replace": "now.getHours() >= 0" }] },
+  { "id": 7, "name": "squeezes one more on the grill",
+    "edits": [{ "file": "src/grill.ts", "find": "kitchen.grill.length >= 4", "replace": "kitchen.grill.length >= 5" }] },
+  { "id": 8, "name": "never runs out of stock",
+    "edits": [{ "file": "src/orders.ts", "find": "      kitchen.beef -= request.qty\n", "replace": "" }] },
+  { "id": 9, "name": "accepts an order for zero",
+    "edits": [{ "file": "src/orders.ts", "find": "if (request.qty) {", "replace": "if (request.qty >= 0) {" }] },
+  { "id": 10, "name": "grills veggie next to beef",
+    "edits": [{ "file": "src/grill.ts", "find": "  if (kitchen.grill.length && kitchen.grill[0].sausage != order.sausage)\n    return { status: 400, body: 'cross-contamination' }\n", "replace": "" }] }
+]

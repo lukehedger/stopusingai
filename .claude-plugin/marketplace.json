@@ -1,0 +1,12 @@
+{
+  "name": "stopusingai",
+  "description": "The talk's Claude Code plugins",
+  "owner": { "name": "stopusingai" },
+  "plugins": [
+    {
+      "name": "talk",
+      "description": "Give a talk from inside Claude Code: full-screen slides, live demo views",
+      "source": "./mod"
+    }
+  ]
+}
